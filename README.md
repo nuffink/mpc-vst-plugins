@@ -11,7 +11,7 @@ the [Plugin Manager](https://github.com/open-mpc/plugin-manager), the installer 
 and skin themes. New plugins are built with the SDK (vendored here at `vendor/mpc-plugin-builder-sdk`); Open MPC releases, lists,
 installs and updates them, along with the plugins built on this repo's own wrapper.
 
-> 💬 **Community:** join [**Open MPC** on Discord](https://discord.gg/sRRysZSgu3) for support, release announcements, plugin requests and MPC hacking.
+> 💬 **Community:** join the [**Open MPC** Facebook group](https://www.facebook.com/groups/openmpc) to share plugins and get help, and [**Open MPC** on Discord](https://discord.gg/sRRysZSgu3) for release news, testing and MPC hacking.
 
 > ☕ **Support:** the catalog and Plugin Manager are free and run in spare time. [Tips on Ko-fi](https://ko-fi.com/sd88me) cover hosting and tooling (about AU$40 a month); [what it pays for and what's planned](https://open-mpc.github.io/support.html).
 

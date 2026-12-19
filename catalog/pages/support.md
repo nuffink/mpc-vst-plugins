@@ -31,7 +31,7 @@ Every plugin is checked before it is listed, to confirm that:
 ## Help without money
 
 - Press **Works for me** on a plugin that does, or report what you tested on.
-- Share a bug report or ask a question on [Discord](https://discord.gg/sRRysZSgu3).
+- Ask a question or help someone in the [Open MPC Facebook group](https://www.facebook.com/groups/openmpc), or on [Discord](https://discord.gg/sRRysZSgu3).
 - List your own plugin or help review one: see the [workflow guide](workflow.html).
 - Tell a plugin's author it works for you.
 

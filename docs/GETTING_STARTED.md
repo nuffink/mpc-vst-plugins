@@ -59,5 +59,5 @@ After the move, saved projects load the copy in `VST2 Plugins`.
   the Plugin Manager (or the project) on a network you do not control.
 - **Developer mode** (on 3.10.1) is not needed for any of this. It turns on SSH as root with no password. Switch it off when you are done on a network you do
   not control.
-- Plugins are community software and run inside MPC: save often, and report problems on
-  [Discord](https://discord.gg/sRRysZSgu3) or GitHub.
+- Plugins are community software and run inside MPC: save often, and report problems in the
+  [Open MPC Facebook group](https://www.facebook.com/groups/openmpc), on [Discord](https://discord.gg/sRRysZSgu3) or on GitHub.
