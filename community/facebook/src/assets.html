@@ -56,6 +56,22 @@
 #start li p code{font:500 23px var(--text);color:var(--fg)}
 #start .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font:400 19px/1.4 var(--text);color:var(--muted)}
 #start .foot strong{font:600 26px var(--display);color:var(--fg);letter-spacing:.05em}
+
+/* COVER B: centred so Facebook's square thumbnail (centre crop) shows the logo */
+#coverb{width:1640px;height:856px}
+#coverb .mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:30px}
+#coverb .grid{display:grid;grid-template-columns:repeat(4,92px);gap:13px;padding:26px;background:var(--body-fill);border:2px solid var(--line);border-radius:28px}
+#coverb .grid i{display:block;height:92px;border-radius:11px;background:var(--lcd-bg);opacity:.85}
+#coverb .grid i.on{background:var(--accent);opacity:1}#coverb .grid i.alt{background:var(--amber);opacity:1}
+#coverb .word{font:700 96px/1 var(--display);letter-spacing:.04em;text-transform:uppercase}
+#coverb .word span{color:var(--accent)}
+#coverb .side{position:absolute;top:50%;transform:translateY(-50%);width:236px;display:flex;flex-direction:column;gap:16px}
+#coverb .side.l{left:140px}#coverb .side.r{right:140px;align-items:flex-end;text-align:right}
+#coverb .side p{margin:0;font:400 26px/1.35 var(--text);color:var(--muted)}
+#coverb .side .brand{font-size:22px;color:var(--muted)}
+#coverb .chips{display:flex;flex-direction:column;gap:10px;align-items:flex-end;font-size:19px}
+#coverb .url{font:600 24px/1 var(--display);letter-spacing:.06em}
+#coverb .note{position:absolute;left:0;right:0;bottom:44px;text-align:center;font:400 15px var(--text);color:var(--muted)}
 </style></head><body>
 
 <div class="frame" id="cover">
@@ -67,6 +83,17 @@
     <div class="url">open-mpc.github.io</div>
   </div>
   <svg class="mpc" id="mpc1" viewBox="0 0 560 334"></svg>
+  <div class="note">Community-run. Not affiliated with Akai Professional or inMusic.</div>
+</div>
+
+
+<div class="frame" id="coverb">
+  <div class="side l"><div class="brand"><span class="dot"></span>Community group</div><p>Plugins, addins and apps for MPC&nbsp;OS and Force.</p><p>Share, ask, get help.</p></div>
+  <div class="mid">
+    <div class="grid"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="alt"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="alt"></i><i></i></div>
+    <div class="word">Open <span>MPC</span></div>
+  </div>
+  <div class="side r"><div class="chips"><span class="chip hot">Plugins</span><span class="chip">Addins</span><span class="chip">Apps</span><span class="chip">Plugin Manager</span></div><div class="url">open-mpc.github.io</div></div>
   <div class="note">Community-run. Not affiliated with Akai Professional or inMusic.</div>
 </div>
 

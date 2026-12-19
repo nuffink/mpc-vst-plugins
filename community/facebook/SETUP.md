@@ -8,7 +8,8 @@ different name than written here.
 
 | File | Where it goes | Size |
 |---|---|---|
-| `cover-1640x856.png` | Group cover photo | 1640 x 856, Facebook's recommended size. Text is kept clear of the edges that phones crop. |
+| `cover-centred-1640x856.png` | Group cover photo (recommended) | 1640 x 856. Groups have no separate profile picture: Facebook makes the small thumbnail by cropping the centre square of the cover, so this version puts the logo there. |
+| `cover-1640x856.png` | Alternative cover | Same size, text left and MPC drawing right. Looks good as a banner but makes a cut-off thumbnail. |
 | `start-here-1080x1350.png` | Image on the pinned "Start here" post | 1080 x 1350, the tallest a feed image shows uncropped |
 | `badge-1080.png` | Square logo: a linked Facebook Page's profile picture, chat icon, or a share image | 1080 x 1080 |
 
@@ -26,7 +27,7 @@ the PNGs.
   both options.
 - **Visibility:** Visible.
 - **Custom URL** (Settings › Customise group › Name and description › Web address): `facebook.com/groups/openmpc`
-- **Cover photo:** `cover-1640x856.png`
+- **Cover photo:** `cover-centred-1640x856.png` (its centre becomes the group's thumbnail)
 - **Admin account:** if you can, create a Facebook **Page** called *Open MPC* (profile picture `badge-1080.png`) and make it a
   group admin. Announcements then come from the project, not your personal profile, and another maintainer can post as the Page
   later. Same reason the catalog prefers org-owned accounts.
