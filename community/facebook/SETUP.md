@@ -74,12 +74,12 @@ Plugins run inside MPC and installers run as root on your device. When you share
 
 **4. When asking for help, give the details**
 ```
-Please include: your device (e.g. MPC Live II, Force), MPC OS version, the plugin and its version, how you installed it (Plugin Manager, installer app, USB stick) and what you saw. Add the Help topic. A photo of the screen helps a lot.
+Please include: your device (e.g. MPC Live II, Force), MPC OS version, the plugin and its version, how you installed it (Plugin Manager, installer app, USB stick) and what you saw. Start the post with [Help]. A photo of the screen helps a lot.
 ```
 
-**5. Use the topics**
+**5. Tag your post**
 ```
-Tag your post with a topic (Help, Showcase, Release, Request, Plugin Manager, Catalog, Dev). It keeps answers findable for the next person.
+Start your post with a tag: [Help], [Showcase], [Release], [Request], [Plugin Manager], [Catalog], [Addins] or [Dev]. It keeps answers findable for the next person.
 ```
 
 **6. Bugs go where they can be fixed**
@@ -107,33 +107,38 @@ Settings › Membership questions. Turn on "Only admins and moderators can appro
 
 The first answer also gives helpers the device and OS before the person even posts.
 
-## 5. Topics
+## 5. Post tags (instead of topics)
 
-Settings › Topics. Create these and turn on "Require topics" if your group has that option.
+Facebook retired admin-managed group topics in 2023, so there is no Topics setting any more. Use a plain-text tag at the start
+of each post instead. Members can then find them with the group's search box (search `[Help]`, `[Release]` and so on).
+Hashtags still work, but a hashtag links to all of Facebook, not just this group.
 
-| Topic | For |
+| Tag | For |
 |---|---|
-| **Help** | Installing, errors, "is this normal?" |
-| **Showcase** | Videos, beats and tracks made with plugins, skins |
-| **Release** | New plugins and updates (developers) |
-| **Request** | "Can someone port X?", feature ideas |
-| **Plugin Manager** | Plugin Manager VST and App |
-| **Catalog** | The website, listings, CPU ratings, reports |
-| **Addins & Mods** | Addins, device patches, SSH |
-| **Dev** | Porting, SDK, skins, Skin Studio |
-| **Announcements** | Admin only, project news |
+| **[Help]** | Installing, errors, "is this normal?" |
+| **[Showcase]** | Videos, beats and tracks made with plugins, skins |
+| **[Release]** | New plugins and updates (developers) |
+| **[Request]** | "Can someone port X?", feature ideas |
+| **[Plugin Manager]** | Plugin Manager VST and App |
+| **[Catalog]** | The website, listings, CPU ratings, reports |
+| **[Addins]** | Addins, device patches, SSH |
+| **[Dev]** | Porting, SDK, skins, Skin Studio |
+| **[News]** | Admin only, project news |
 
 ## 6. Features and settings checklist
 
 Settings › Group settings, Admin tools and Features:
 
-- [ ] **Post approval:** off for most members, but turn on **"Approve posts from new members"** (first 2 weeks). Spam is
-      almost always a new account's first post.
+- [ ] **Post approval:** Facebook has no "new members only" switch here. It is all posts or none. Leave it **off** and let
+      Admin Assist (below) hold back new and suspicious accounts. Spam is almost always a new account's first post.
+      If spam gets through anyway in the early weeks, turn post approval on for everyone until moderators are in place.
 - [ ] **Admin Assist** (Admin tools › Admin Assist), add these criteria:
-  - Decline posts from accounts less than 1 month old
+  - Send to pending (or decline) posts from authors whose **Facebook account** is 1 month old or less. This is the closest
+    thing to "new members only".
+  - If your Admin Assist offers a criterion for **how long the author has been in the group**, also send posts to pending
+    from people who joined in the last 7 days (pick the shortest option it offers).
   - Decline posts containing: `crack`, `keygen`, `cracked`, `torrent`, `rom download`, `whatsapp`, `telegram`, `crypto`, `investment`
-  - Decline comments with links from people who joined in the last 2 weeks
-  - Suggest topics automatically (if offered)
+  - Decline comments that contain links from accounts 1 month old or less
 - [ ] **Keyword alerts** (Admin tools › Keyword alerts): `rom`, `firmware`, `zip`, `bricked`, `won't boot`, `root`, `ssh`, `refund`.
       These are not bans, they just tell you to look. `bricked` and `won't boot` are worth answering fast.
 - [ ] **Anonymous posting:** off. Support needs a person to follow up with.
@@ -167,7 +172,7 @@ Catalog: https://open-mpc.github.io
 
 On MPC OS 3.9.1 or 2.x, or on a Force? The guide has the steps for those too.
 
-Stuck? Post with the Help topic and tell us your device, MPC OS version, the plugin and how you installed it. A photo of the screen helps.
+Stuck? Start a post with [Help] and tell us your device, MPC OS version, the plugin and how you installed it. A photo of the screen helps.
 
 Everything here is free and run in spare time. If a plugin works well for you, please press Works for me on its catalog card. It helps the next person, and it helps developers know what to fix.
 
@@ -179,7 +184,7 @@ Cheers, and welcome.
 ```
 How to get help fast
 
-Copy this into your post and fill it in:
+Start your post with [Help], then copy this in and fill it in:
 
 Device:
 MPC OS version:
@@ -215,7 +220,7 @@ Great, this is the place to share them.
 
 Listing is free. The catalog needs public source under an open licence, no ROMs or firmware, and no other company's branding. Free closed-source plugins and paid plugins can be listed as links.
 
-When you release, post it here with the Release topic and a short video or screenshot. One post per release please.
+When you release, post it here starting with [Release], with a short video or screenshot. One post per release please.
 
 Developers who join, let us know and we will add the Group expert badge so your answers stand out.
 ```
@@ -229,9 +234,9 @@ Welcome to everyone who joined this week, [tag new members].
 Start with the pinned "Start here" post. Tell us what you have, and what you would love to run on it.
 ```
 
-**New release (developers, Release topic)**
+**New release (developers)**
 ```
-[Plugin name] [version] is out.
+[Release] [Plugin name] [version] is out.
 
 What it is: [one line, e.g. a 4-voice FM synth with 8 Q-Link macros]
 Works on: [MPC Live II, One+, X, Key 61, Force / Gen1 and Gen2] with MPC OS [3.10.1+]
@@ -243,17 +248,17 @@ Source: [GitHub link]
 [video or screenshot]
 ```
 
-**Plugin request (Request topic)**
+**Plugin request**
 ```
-Request: [what you want, e.g. a port of X, or a plugin that does Y]
+[Request] [what you want, e.g. a port of X, or a plugin that does Y]
 
 Why: [what you would use it for]
 Open source? [link to the engine or project if you know one]
 ```
 
-**Monthly roundup (Announcements, admin)**
+**Monthly roundup (admin)**
 ```
-Open MPC this month
+[News] Open MPC this month
 
 New in the catalog: [list]
 Updated: [list]
@@ -282,4 +287,4 @@ Catalog: https://open-mpc.github.io
 3. Add the group link next to the Discord link in the repo README, the catalog site footer and the support page.
    (Docs and site change, one small PR.)
 4. Share the Start here post in the larger MPC Facebook groups, where their rules allow it.
-5. After a month, look at Group insights: busiest times, top topics. Post the monthly roundup at the busiest time.
+5. After a month, look at Group insights: busiest times, most active posts. Post the monthly roundup at the busiest time.
